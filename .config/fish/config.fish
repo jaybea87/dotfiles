@@ -49,5 +49,5 @@ status --is-interactive; and jenv init - | grep -v '^jenv rehash' | source
 source "$(brew --prefix)/share/google-cloud-sdk/path.fish.inc"
 
 ### MANAGED BY RANCHER DESKTOP START (DO NOT EDIT)
-set --export --prepend PATH "/Users/jberg/.rd/bin"
+set --export --prepend PATH "/Users/jannik.berg/.rd/bin"
 ### MANAGED BY RANCHER DESKTOP END (DO NOT EDIT)

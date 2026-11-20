@@ -129,6 +129,15 @@ setup_plugins() {
     fi
 }
 
+setup_zscaler_certs() {
+    log "Configuring Zscaler certs for JDKs..."
+    if sh "${SCRIPT_DIR}/zscaler-java-certs.sh"; then
+        log "Zscaler certs configured"
+    else
+        log_warning "Failed to configure Zscaler certs"
+    fi
+}
+
 finalize_setup() {
     log "Rehashing jenv shims..."
     jenv rehash
@@ -152,6 +161,7 @@ main() {
     install_jenv || exit 1
     configure_jenv || exit 1
     setup_plugins
+    setup_zscaler_certs
     finalize_setup
 
     log "jenv setup completed successfully"
