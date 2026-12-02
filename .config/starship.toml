@@ -14,3 +14,6 @@ disabled = false
 # and renames every matching kube context into a more readable format (`gke-cluster-name`):
 context_pattern = "gke_.*_(?P<cluster>[\\w-]+)"
 context_alias = "$cluster"
+
+[nodejs]
+disabled = true

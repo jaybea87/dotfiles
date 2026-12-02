@@ -19,6 +19,7 @@ brew 'jmeter'
 brew 'cloc'
 brew 'homebrew/core/opencode'
 brew 'node'
+brew 'pnpm'
 
 # Shell and prompt
 brew 'fish'
